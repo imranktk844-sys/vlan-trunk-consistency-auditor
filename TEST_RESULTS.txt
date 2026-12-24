@@ -1,0 +1,35 @@
+test_access_matching (test_vlan_audit.AuditTests.test_access_matching) ... ok
+test_access_mismatch (test_vlan_audit.AuditTests.test_access_mismatch) ... ok
+test_access_not_defined (test_vlan_audit.AuditTests.test_access_not_defined) ... ok
+test_allowed_asymmetry (test_vlan_audit.AuditTests.test_allowed_asymmetry) ... ok
+test_cli_fault_exit (test_vlan_audit.AuditTests.test_cli_fault_exit) ... ok
+test_cli_invalid_exit (test_vlan_audit.AuditTests.test_cli_invalid_exit) ... ok
+test_duplicate_link_rejected (test_vlan_audit.AuditTests.test_duplicate_link_rejected) ... ok
+test_healthy_cli_exit (test_vlan_audit.AuditTests.test_healthy_cli_exit) ... ok
+test_intersection (test_vlan_audit.AuditTests.test_intersection) ... ok
+test_missing_vlan (test_vlan_audit.AuditTests.test_missing_vlan) ... ok
+test_mode_mismatch (test_vlan_audit.AuditTests.test_mode_mismatch) ... ok
+test_native_mismatch (test_vlan_audit.AuditTests.test_native_mismatch) ... ok
+test_native_not_allowed (test_vlan_audit.AuditTests.test_native_not_allowed) ... ok
+test_native_not_defined (test_vlan_audit.AuditTests.test_native_not_defined) ... ok
+test_one_pass_one_fail (test_vlan_audit.AuditTests.test_one_pass_one_fail) ... ok
+test_reject_deep_json (test_vlan_audit.AuditTests.test_reject_deep_json) ... ok
+test_reject_duplicate_json_key (test_vlan_audit.AuditTests.test_reject_duplicate_json_key) ... ok
+test_reject_duplicate_vlan_list (test_vlan_audit.AuditTests.test_reject_duplicate_vlan_list) ... ok
+test_reject_empty_switch_mapping (test_vlan_audit.AuditTests.test_reject_empty_switch_mapping) ... ok
+test_reject_endpoint_name_colon (test_vlan_audit.AuditTests.test_reject_endpoint_name_colon) ... ok
+test_reject_invalid_id (test_vlan_audit.AuditTests.test_reject_invalid_id) ... ok
+test_reject_invalid_utf8 (test_vlan_audit.AuditTests.test_reject_invalid_utf8) ... ok
+test_reject_link_same_switch (test_vlan_audit.AuditTests.test_reject_link_same_switch) ... ok
+test_reject_nested_duplicate_json_key (test_vlan_audit.AuditTests.test_reject_nested_duplicate_json_key) ... ok
+test_reject_nonstandard_json_constant (test_vlan_audit.AuditTests.test_reject_nonstandard_json_constant) ... ok
+test_reject_oversize (test_vlan_audit.AuditTests.test_reject_oversize) ... ok
+test_reject_unknown_field (test_vlan_audit.AuditTests.test_reject_unknown_field) ... ok
+test_reject_unknown_port (test_vlan_audit.AuditTests.test_reject_unknown_port) ... ok
+test_reject_vlan_string (test_vlan_audit.AuditTests.test_reject_vlan_string) ... ok
+test_trunk_fault_on_mixed_mode_link (test_vlan_audit.AuditTests.test_trunk_fault_on_mixed_mode_link) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.610s
+
+OK
